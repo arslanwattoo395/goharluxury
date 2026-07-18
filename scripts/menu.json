@@ -1,0 +1,502 @@
+[
+  {
+    "name": "Pizza Bank Special",
+    "slug": "pizza-bank-special",
+    "type": "pizza",
+    "category": "pizza",
+    "sku": "PZ-PIZZA-BANK-SPECIAL",
+    "description": "A signature pizza loaded with premium toppings and cheese. A customer favorite at Pizza Bank.",
+    "metaTitle": "Pizza Bank Special - Pizza Bank",
+    "metaDescription": "Order the famous Pizza Bank Special online. Available in Small, Medium, and Large sizes.",
+    "sizes": [
+      { "name": "Small", "price": 790, "sku": "PZ-PIZZA-BANK-SPECIAL-S", "sortOrder": 1 },
+      { "name": "Medium", "price": 1500, "sku": "PZ-PIZZA-BANK-SPECIAL-M", "sortOrder": 2 },
+      { "name": "Large", "price": 2000, "sku": "PZ-PIZZA-BANK-SPECIAL-L", "sortOrder": 3 }
+    ]
+  },
+  {
+    "name": "Mints Pizza",
+    "slug": "mints-pizza",
+    "type": "pizza",
+    "category": "pizza",
+    "sku": "PZ-MINTS-PIZZA",
+    "description": "Refreshing mint infused pizza with a unique flavor blend.",
+    "metaTitle": "Mints Pizza - Pizza Bank",
+    "metaDescription": "Try our refreshing Mints Pizza available in Small and Medium sizes.",
+    "sizes": [
+      { "name": "Small", "price": 790, "sku": "PZ-MINTS-PIZZA-S", "sortOrder": 1 },
+      { "name": "Medium", "price": 1500, "sku": "PZ-MINTS-PIZZA-M", "sortOrder": 2 }
+    ]
+  },
+  {
+    "name": "Kabab Pizza",
+    "slug": "kabab-pizza",
+    "type": "pizza",
+    "category": "pizza",
+    "sku": "PZ-KABAB-PIZZA",
+    "description": "Delicious kabab toppings on a cheesy pizza base.",
+    "metaTitle": "Kabab Pizza - Pizza Bank",
+    "metaDescription": "Enjoy Kabab Pizza with tender kabab pieces. Small and Medium sizes available.",
+    "sizes": [
+      { "name": "Small", "price": 790, "sku": "PZ-KABAB-PIZZA-S", "sortOrder": 1 },
+      { "name": "Medium", "price": 1500, "sku": "PZ-KABAB-PIZZA-M", "sortOrder": 2 }
+    ]
+  },
+  {
+    "name": "Executive Pizza",
+    "slug": "executive-pizza",
+    "type": "pizza",
+    "category": "pizza",
+    "sku": "PZ-EXECUTIVE-PIZZA",
+    "description": "Premium executive style pizza with high-quality ingredients.",
+    "metaTitle": "Executive Pizza - Pizza Bank",
+    "metaDescription": "Order Executive Pizza for a luxurious taste. Small and Medium sizes.",
+    "sizes": [
+      { "name": "Small", "price": 790, "sku": "PZ-EXECUTIVE-PIZZA-S", "sortOrder": 1 },
+      { "name": "Medium", "price": 1500, "sku": "PZ-EXECUTIVE-PIZZA-M", "sortOrder": 2 }
+    ]
+  },
+  {
+    "name": "Chikan Crunch",
+    "slug": "chikan-crunch",
+    "type": "pizza",
+    "category": "pizza",
+    "sku": "PZ-CHIKAN-CRUNCH",
+    "description": "Crispy chicken crunch pizza with a satisfying texture.",
+    "metaTitle": "Chikan Crunch - Pizza Bank",
+    "metaDescription": "Experience the crunchy chicken delight in Small or Medium size.",
+    "sizes": [
+      { "name": "Small", "price": 790, "sku": "PZ-CHIKAN-CRUNCH-S", "sortOrder": 1 },
+      { "name": "Medium", "price": 1500, "sku": "PZ-CHIKAN-CRUNCH-M", "sortOrder": 2 }
+    ]
+  },
+  {
+    "name": "Crown Crust Pizza",
+    "slug": "crown-crust-pizza",
+    "type": "pizza",
+    "category": "pizza",
+    "sku": "PZ-CROWN-CRUST-PIZZA",
+    "description": "Special crown crust pizza with a unique edge filling.",
+    "metaTitle": "Crown Crust Pizza - Pizza Bank",
+    "metaDescription": "Try our famous Crown Crust Pizza, available only in Medium size.",
+    "sizes": [
+      { "name": "Medium", "price": 1500, "sku": "PZ-CROWN-CRUST-PIZZA-M", "sortOrder": 1 }
+    ]
+  },
+  {
+    "name": "Turkish Pizza",
+    "slug": "turkish-pizza",
+    "type": "pizza",
+    "category": "pizza",
+    "sku": "PZ-TURKISH-PIZZA",
+    "description": "Authentic Turkish style pizza with rich spices.",
+    "metaTitle": "Turkish Pizza - Pizza Bank",
+    "metaDescription": "Enjoy the authentic flavors of Turkish Pizza in Medium size.",
+    "sizes": [
+      { "name": "Medium", "price": 1500, "sku": "PZ-TURKISH-PIZZA-M", "sortOrder": 1 }
+    ]
+  },
+  {
+    "name": "Special Double Layer",
+    "slug": "special-double-layer",
+    "type": "pizza",
+    "category": "pizza",
+    "sku": "PZ-SPECIAL-DOUBLE-LAYER",
+    "description": "Double layer pizza with extra cheese and toppings.",
+    "metaTitle": "Special Double Layer Pizza - Pizza Bank",
+    "metaDescription": "Indulge in our Special Double Layer pizza. Medium size only.",
+    "sizes": [
+      { "name": "Medium", "price": 1700, "sku": "PZ-SPECIAL-DOUBLE-LAYER-M", "sortOrder": 1 }
+    ]
+  },
+  {
+    "name": "Extreem Double Layer",
+    "slug": "extreem-double-layer",
+    "type": "pizza",
+    "category": "pizza",
+    "sku": "PZ-EXTREEM-DOUBLE-LAYER",
+    "description": "Extreme double layer pizza for the ultimate pizza lover.",
+    "metaTitle": "Extreem Double Layer Pizza - Pizza Bank",
+    "metaDescription": "Go extreme with our Double Layer pizza. Medium size.",
+    "sizes": [
+      { "name": "Medium", "price": 1700, "sku": "PZ-EXTREEM-DOUBLE-LAYER-M", "sortOrder": 1 }
+    ]
+  },
+  {
+    "name": "Mughlai Pizza",
+    "slug": "mughlai-pizza",
+    "type": "pizza",
+    "category": "pizza",
+    "sku": "PZ-MUGHLAI-PIZZA",
+    "description": "Rich Mughlai inspired pizza with creamy and spicy flavors.",
+    "metaTitle": "Mughlai Pizza - Pizza Bank",
+    "metaDescription": "Experience the royal taste of Mughlai Pizza in multiple sizes.",
+    "sizes": [
+      { "name": "Small", "price": 680, "sku": "PZ-MUGHLAI-PIZZA-S", "sortOrder": 1 },
+      { "name": "Medium", "price": 1200, "sku": "PZ-MUGHLAI-PIZZA-M", "sortOrder": 2 },
+      { "name": "Large", "price": 1700, "sku": "PZ-MUGHLAI-PIZZA-L", "sortOrder": 3 },
+      { "name": "Family", "price": 2300, "sku": "PZ-MUGHLAI-PIZZA-F", "sortOrder": 4 }
+    ]
+  },
+  {
+    "name": "Chicken Tikka Pizza",
+    "slug": "chicken-tikka-pizza",
+    "type": "pizza",
+    "category": "pizza",
+    "sku": "PZ-CHICKEN-TIKKA-PIZZA",
+    "description": "Classic chicken tikka topping on a delicious pizza.",
+    "metaTitle": "Chicken Tikka Pizza - Pizza Bank",
+    "metaDescription": "Order Chicken Tikka Pizza in Small or Medium size.",
+    "sizes": [
+      { "name": "Small", "price": 680, "sku": "PZ-CHICKEN-TIKKA-PIZZA-S", "sortOrder": 1 },
+      { "name": "Medium", "price": 1200, "sku": "PZ-CHICKEN-TIKKA-PIZZA-M", "sortOrder": 2 }
+    ]
+  },
+  {
+    "name": "Chicken Fajita Pizza",
+    "slug": "chicken-fajita-pizza",
+    "type": "pizza",
+    "category": "pizza",
+    "sku": "PZ-CHICKEN-FAJITA-PIZZA",
+    "description": "Spicy chicken fajita pizza with bell peppers and onions.",
+    "metaTitle": "Chicken Fajita Pizza - Pizza Bank",
+    "metaDescription": "Enjoy the sizzling Chicken Fajita Pizza. Small and Medium sizes.",
+    "sizes": [
+      { "name": "Small", "price": 680, "sku": "PZ-CHICKEN-FAJITA-PIZZA-S", "sortOrder": 1 },
+      { "name": "Medium", "price": 1200, "sku": "PZ-CHICKEN-FAJITA-PIZZA-M", "sortOrder": 2 }
+    ]
+  },
+  {
+    "name": "Supreme Pizza",
+    "slug": "supreme-pizza",
+    "type": "pizza",
+    "category": "pizza",
+    "sku": "PZ-SUPREME-PIZZA",
+    "description": "Loaded with a supreme combination of meats and veggies.",
+    "metaTitle": "Supreme Pizza - Pizza Bank",
+    "metaDescription": "The ultimate Supreme Pizza available in Small and Medium.",
+    "sizes": [
+      { "name": "Small", "price": 680, "sku": "PZ-SUPREME-PIZZA-S", "sortOrder": 1 },
+      { "name": "Medium", "price": 1200, "sku": "PZ-SUPREME-PIZZA-M", "sortOrder": 2 }
+    ]
+  },
+  {
+    "name": "Chicken Park Pari",
+    "slug": "chicken-park-pari",
+    "type": "pizza",
+    "category": "pizza",
+    "sku": "PZ-CHICKEN-PARK-PARI",
+    "description": "Unique chicken park pari flavor with a creamy touch.",
+    "metaTitle": "Chicken Park Pari - Pizza Bank",
+    "metaDescription": "Try Chicken Park Pari pizza in Small or Medium size.",
+    "sizes": [
+      { "name": "Small", "price": 750, "sku": "PZ-CHICKEN-PARK-PARI-S", "sortOrder": 1 },
+      { "name": "Medium", "price": 1350, "sku": "PZ-CHICKEN-PARK-PARI-M", "sortOrder": 2 }
+    ]
+  },
+  {
+    "name": "Chicken Malai Boti",
+    "slug": "chicken-malai-boti",
+    "type": "pizza",
+    "category": "pizza",
+    "sku": "PZ-CHICKEN-MALAI-BOTI",
+    "description": "Creamy malai boti pizza with tender chicken pieces.",
+    "metaTitle": "Chicken Malai Boti Pizza - Pizza Bank",
+    "metaDescription": "Delicious Chicken Malai Boti pizza. Small and Medium sizes.",
+    "sizes": [
+      { "name": "Small", "price": 750, "sku": "PZ-CHICKEN-MALAI-BOTI-S", "sortOrder": 1 },
+      { "name": "Medium", "price": 1350, "sku": "PZ-CHICKEN-MALAI-BOTI-M", "sortOrder": 2 }
+    ]
+  },
+  {
+    "name": "Chicken Tikka Creamy",
+    "slug": "chicken-tikka-creamy",
+    "type": "pizza",
+    "category": "pizza",
+    "sku": "PZ-CHICKEN-TIKKA-CREAMY",
+    "description": "Creamy chicken tikka pizza with rich sauce and cheese.",
+    "metaTitle": "Chicken Tikka Creamy - Pizza Bank",
+    "metaDescription": "Indulge in Creamy Chicken Tikka pizza in multiple sizes.",
+    "sizes": [
+      { "name": "Small", "price": 750, "sku": "PZ-CHICKEN-TIKKA-CREAMY-S", "sortOrder": 1 },
+      { "name": "Medium", "price": 1350, "sku": "PZ-CHICKEN-TIKKA-CREAMY-M", "sortOrder": 2 },
+      { "name": "Large", "price": 1900, "sku": "PZ-CHICKEN-TIKKA-CREAMY-L", "sortOrder": 3 },
+      { "name": "Family", "price": 2500, "sku": "PZ-CHICKEN-TIKKA-CREAMY-F", "sortOrder": 4 }
+    ]
+  },
+  {
+    "name": "Kabab Crust Pizza",
+    "slug": "kabab-crust-pizza",
+    "type": "pizza",
+    "category": "pizza",
+    "sku": "PZ-KABAB-CRUST-PIZZA",
+    "description": "Pizza with a unique kabab crust edge filling.",
+    "metaTitle": "Kabab Crust Pizza - Pizza Bank",
+    "metaDescription": "Try our signature Kabab Crust Pizza in Medium, Large, or Family size.",
+    "sizes": [
+      { "name": "Medium", "price": 1500, "sku": "PZ-KABAB-CRUST-PIZZA-M", "sortOrder": 1 },
+      { "name": "Large", "price": 2000, "sku": "PZ-KABAB-CRUST-PIZZA-L", "sortOrder": 2 },
+      { "name": "Family", "price": 2600, "sku": "PZ-KABAB-CRUST-PIZZA-F", "sortOrder": 3 }
+    ]
+  },
+  {
+    "name": "Special Zinger Burger",
+    "slug": "special-zinger-burger",
+    "type": "burger",
+    "category": "burgers",
+    "sku": "BG-SPECIAL-ZINGER-BURGER",
+    "description": "Special zinger burger with crispy chicken and special sauce.",
+    "metaTitle": "Special Zinger Burger - Pizza Bank",
+    "metaDescription": "Order the Special Zinger Burger for a delicious meal.",
+    "sizes": [
+      { "name": "Regular", "price": 590, "sku": "BG-SPECIAL-ZINGER-BURGER-REG", "sortOrder": 1 }
+    ]
+  },
+  {
+    "name": "Grill Burger",
+    "slug": "grill-burger",
+    "type": "burger",
+    "category": "burgers",
+    "sku": "BG-GRILL-BURGER",
+    "description": "Juicy grilled burger with charbroiled flavor.",
+    "metaTitle": "Grill Burger - Pizza Bank",
+    "metaDescription": "Enjoy our tasty Grill Burger at Pizza Bank.",
+    "sizes": [
+      { "name": "Regular", "price": 590, "sku": "BG-GRILL-BURGER-REG", "sortOrder": 1 }
+    ]
+  },
+  {
+    "name": "Chicken Fillet Burger",
+    "slug": "chicken-fillet-burger",
+    "type": "burger",
+    "category": "burgers",
+    "sku": "BG-CHICKEN-FILLET-BURGER",
+    "description": "Soft chicken fillet burger with fresh lettuce and mayo.",
+    "metaTitle": "Chicken Fillet Burger - Pizza Bank",
+    "metaDescription": "Try our Chicken Fillet Burger – tender and tasty.",
+    "sizes": [
+      { "name": "Regular", "price": 410, "sku": "BG-CHICKEN-FILLET-BURGER-REG", "sortOrder": 1 }
+    ]
+  },
+  {
+    "name": "Zinger Burger",
+    "slug": "zinger-burger",
+    "type": "burger",
+    "category": "burgers",
+    "sku": "BG-ZINGER-BURGER",
+    "description": "Classic zinger burger with crispy chicken and spicy mayo.",
+    "metaTitle": "Zinger Burger - Pizza Bank",
+    "metaDescription": "Order the original Zinger Burger – a customer favorite.",
+    "sizes": [
+      { "name": "Regular", "price": 390, "sku": "BG-ZINGER-BURGER-REG", "sortOrder": 1 }
+    ]
+  },
+  {
+    "name": "Chicken Chapli Burger",
+    "slug": "chicken-chapli-burger",
+    "type": "burger",
+    "category": "burgers",
+    "sku": "BG-CHICKEN-CHAPLI-BURGER",
+    "description": "Pakistani style chapli burger made with spiced chicken patty.",
+    "metaTitle": "Chicken Chapli Burger - Pizza Bank",
+    "metaDescription": "Experience the authentic Chicken Chapli Burger at Pizza Bank.",
+    "sizes": [
+      { "name": "Regular", "price": 360, "sku": "BG-CHICKEN-CHAPLI-BURGER-REG", "sortOrder": 1 }
+    ]
+  },
+  {
+    "name": "Chicken Burger",
+    "slug": "chicken-burger",
+    "type": "burger",
+    "category": "burgers",
+    "sku": "BG-CHICKEN-BURGER",
+    "description": "Simple and delicious chicken burger.",
+    "metaTitle": "Chicken Burger - Pizza Bank",
+    "metaDescription": "Classic Chicken Burger made fresh for you.",
+    "sizes": [
+      { "name": "Regular", "price": 360, "sku": "BG-CHICKEN-BURGER-REG", "sortOrder": 1 }
+    ]
+  },
+  {
+    "name": "Deal 1",
+    "slug": "deal-1",
+    "type": "deal",
+    "category": "value-deals",
+    "sku": "DL-DEAL-1",
+    "description": "Value Deal 1 – great savings on your favorite items.",
+    "metaTitle": "Deal 1 - Pizza Bank Value Deals",
+    "metaDescription": "Order Deal 1 for an affordable combo meal at Pizza Bank.",
+    "sizes": [
+      { "name": "Combo", "price": 999, "sku": "DL-DEAL-1-COMBO", "sortOrder": 1 }
+    ]
+  },
+  {
+    "name": "Deal 2",
+    "slug": "deal-2",
+    "type": "deal",
+    "category": "value-deals",
+    "sku": "DL-DEAL-2",
+    "description": "Value Deal 2 – more food for less.",
+    "metaTitle": "Deal 2 - Pizza Bank Value Deals",
+    "metaDescription": "Save big with Deal 2 at Pizza Bank.",
+    "sizes": [
+      { "name": "Combo", "price": 1899, "sku": "DL-DEAL-2-COMBO", "sortOrder": 1 }
+    ]
+  },
+  {
+    "name": "Deal 3",
+    "slug": "deal-3",
+    "type": "deal",
+    "category": "value-deals",
+    "sku": "DL-DEAL-3",
+    "description": "Value Deal 3 – family sized savings.",
+    "metaTitle": "Deal 3 - Pizza Bank Value Deals",
+    "metaDescription": "Get Deal 3 for an amazing family meal deal.",
+    "sizes": [
+      { "name": "Combo", "price": 3000, "sku": "DL-DEAL-3-COMBO", "sortOrder": 1 }
+    ]
+  },
+  {
+    "name": "Deal 4",
+    "slug": "deal-4",
+    "type": "deal",
+    "category": "value-deals",
+    "sku": "DL-DEAL-4",
+    "description": "Value Deal 4 – premium combo at a great price.",
+    "metaTitle": "Deal 4 - Pizza Bank Value Deals",
+    "metaDescription": "Enjoy Deal 4 for a premium feast.",
+    "sizes": [
+      { "name": "Combo", "price": 3250, "sku": "DL-DEAL-4-COMBO", "sortOrder": 1 }
+    ]
+  },
+  {
+    "name": "Deal 5",
+    "slug": "deal-5",
+    "type": "deal",
+    "category": "value-deals",
+    "sku": "DL-DEAL-5",
+    "description": "Value Deal 5 – another great combo option.",
+    "metaTitle": "Deal 5 - Pizza Bank Value Deals",
+    "metaDescription": "Choose Deal 5 for variety and value.",
+    "sizes": [
+      { "name": "Combo", "price": 3250, "sku": "DL-DEAL-5-COMBO", "sortOrder": 1 }
+    ]
+  },
+  {
+    "name": "Deal 6",
+    "slug": "deal-6",
+    "type": "deal",
+    "category": "value-deals",
+    "sku": "DL-DEAL-6",
+    "description": "Value Deal 6 – ultimate combo for large groups.",
+    "metaTitle": "Deal 6 - Pizza Bank Value Deals",
+    "metaDescription": "Get the best value with Deal 6 at Pizza Bank.",
+    "sizes": [
+      { "name": "Combo", "price": 4300, "sku": "DL-DEAL-6-COMBO", "sortOrder": 1 }
+    ]
+  },
+  {
+    "name": "Deal 7",
+    "slug": "deal-7",
+    "type": "deal",
+    "category": "value-deals",
+    "sku": "DL-DEAL-7",
+    "description": "Value Deal 7 – budget friendly combo.",
+    "metaTitle": "Deal 7 - Pizza Bank Value Deals",
+    "metaDescription": "Save money with Deal 7.",
+    "sizes": [
+      { "name": "Combo", "price": 750, "sku": "DL-DEAL-7-COMBO", "sortOrder": 1 }
+    ]
+  },
+  {
+    "name": "Deal 8",
+    "slug": "deal-8",
+    "type": "deal",
+    "category": "value-deals",
+    "sku": "DL-DEAL-8",
+    "description": "Value Deal 8 – medium combo.",
+    "metaTitle": "Deal 8 - Pizza Bank Value Deals",
+    "metaDescription": "Order Deal 8 for a satisfying meal.",
+    "sizes": [
+      { "name": "Combo", "price": 1280, "sku": "DL-DEAL-8-COMBO", "sortOrder": 1 }
+    ]
+  },
+  {
+    "name": "Deal 9",
+    "slug": "deal-9",
+    "type": "deal",
+    "category": "value-deals",
+    "sku": "DL-DEAL-9",
+    "description": "Value Deal 9 – great for sharing.",
+    "metaTitle": "Deal 9 - Pizza Bank Value Deals",
+    "metaDescription": "Enjoy Deal 9 with family or friends.",
+    "sizes": [
+      { "name": "Combo", "price": 1600, "sku": "DL-DEAL-9-COMBO", "sortOrder": 1 }
+    ]
+  },
+  {
+    "name": "Deal 10",
+    "slug": "deal-10",
+    "type": "deal",
+    "category": "value-deals",
+    "sku": "DL-DEAL-10",
+    "description": "Value Deal 10 – larger combo.",
+    "metaTitle": "Deal 10 - Pizza Bank Value Deals",
+    "metaDescription": "Get more value with Deal 10.",
+    "sizes": [
+      { "name": "Combo", "price": 2300, "sku": "DL-DEAL-10-COMBO", "sortOrder": 1 }
+    ]
+  },
+  {
+    "name": "Deal 11",
+    "slug": "deal-11",
+    "type": "deal",
+    "category": "value-deals",
+    "sku": "DL-DEAL-11",
+    "description": "Value Deal 11 – ultimate savings.",
+    "metaTitle": "Deal 11 - Pizza Bank Value Deals",
+    "metaDescription": "Try Deal 11 for the best combo value.",
+    "sizes": [
+      { "name": "Combo", "price": 3000, "sku": "DL-DEAL-11-COMBO", "sortOrder": 1 }
+    ]
+  },
+  {
+    "name": "Single Deal",
+    "slug": "single-deal",
+    "type": "deal",
+    "category": "value-deals",
+    "sku": "DL-SINGLE-DEAL",
+    "description": "Single portion deal for one person.",
+    "metaTitle": "Single Deal - Pizza Bank",
+    "metaDescription": "Perfect single meal deal at Pizza Bank.",
+    "sizes": [
+      { "name": "Single", "price": 600, "sku": "DL-SINGLE-DEAL-SINGLE", "sortOrder": 1 }
+    ]
+  },
+  {
+    "name": "Soft Drink 0.5L",
+    "slug": "soft-drink-05l",
+    "type": "beverage",
+    "category": "beverages",
+    "sku": "BV-SOFT-DRINK-05L",
+    "description": "Refreshing soft drink 0.5 liter bottle.",
+    "metaTitle": "Soft Drink 0.5L - Pizza Bank",
+    "metaDescription": "Order a chilled 0.5L soft drink with your meal.",
+    "sizes": [
+      { "name": "0.5L", "price": 120, "sku": "BV-SOFT-DRINK-05L-05L", "sortOrder": 1 }
+    ]
+  },
+  {
+    "name": "Soft Drink 1.5L",
+    "slug": "soft-drink-15l",
+    "type": "beverage",
+    "category": "beverages",
+    "sku": "BV-SOFT-DRINK-15L",
+    "description": "Large 1.5 liter soft drink bottle.",
+    "metaTitle": "Soft Drink 1.5L - Pizza Bank",
+    "metaDescription": "Share a 1.5L soft drink with your group.",
+    "sizes": [
+      { "name": "1.5L", "price": 220, "sku": "BV-SOFT-DRINK-15L-15L", "sortOrder": 1 }
+    ]
+  }
+]

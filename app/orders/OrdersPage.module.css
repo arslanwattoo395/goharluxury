@@ -1,0 +1,268 @@
+/* OrdersPage.module.css – modern, food‑brand dashboard */
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+  animation: fadeIn 0.3s ease-out;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 2rem;
+  border-left: 4px solid #dc2626;
+  padding-left: 1rem;
+}
+
+.section {
+  margin-bottom: 2.5rem;
+}
+
+.sectionTitle {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 1.5rem;
+}
+
+.ordersGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+@media (min-width: 768px) {
+  .ordersGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (min-width: 1024px) {
+  .ordersGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Order Card */
+.orderCard {
+  background: white;
+  border-radius: 1.5rem;
+  padding: 1.25rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  animation: fadeInUp 0.4s cubic-bezier(0.2, 0.9, 0.4, 1.1) both;
+}
+.orderCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px -8px rgba(0, 0, 0, 0.1);
+}
+.orderCard:focus-visible {
+  outline: 2px solid #dc2626;
+  outline-offset: 2px;
+}
+
+/* Card Header */
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.orderNumber {
+  font-weight: 700;
+  font-size: 1rem;
+  background: #f3f4f6;
+  padding: 0.2rem 0.6rem;
+  border-radius: 2rem;
+  color: #1f2937;
+}
+.orderDate {
+  font-size: 0.75rem;
+  color: #6b7280;
+  margin-left: 0.5rem;
+}
+
+/* Status Badges */
+.statusBadge {
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 0.2rem 0.7rem;
+  border-radius: 2rem;
+  text-transform: capitalize;
+}
+.statusPending {
+  background: #fef3c7;
+  color: #b45309;
+}
+.statusConfirmed {
+  background: #dbeafe;
+  color: #1e40af;
+}
+.statusPreparing {
+  background: #e0e7ff;
+  color: #3730a3;
+}
+.statusOutForDelivery {
+  background: #fed7aa;
+  color: #9a3412;
+}
+.statusDelivered {
+  background: #dcfce7;
+  color: #166534;
+}
+.statusCancelled {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+.statusUnknown {
+  background: #e5e7eb;
+  color: #4b5563;
+}
+
+/* Card Details */
+.cardDetails {
+  border-top: 1px solid #f3f4f6;
+  padding-top: 0.75rem;
+}
+.detailRow {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+  font-size: 0.85rem;
+}
+.detailLabel {
+  color: #6b7280;
+}
+.detailValue {
+  font-weight: 500;
+  color: #1f2937;
+}
+
+/* Track Button */
+.trackBtn {
+  background: #dc2626;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 2rem;
+  font-weight: 500;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+  width: fit-content;
+}
+.trackBtn:hover {
+  background: #b91c1c;
+  transform: scale(0.98);
+}
+
+/* Empty State */
+.emptyState {
+  text-align: center;
+  padding: 3rem 1rem;
+  background: white;
+  border-radius: 2rem;
+  margin: 2rem auto;
+  max-width: 500px;
+}
+.emptyIcon {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+}
+.emptyState h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+.emptyState p {
+  color: #6b7280;
+  margin-bottom: 1.5rem;
+}
+.browseBtn {
+  display: inline-block;
+  background: #dc2626;
+  color: white;
+  padding: 0.6rem 1.5rem;
+  border-radius: 2rem;
+  font-weight: 500;
+  transition: background 0.2s;
+  text-decoration: none;
+}
+.browseBtn:hover {
+  background: #b91c1c;
+}
+
+/* Error State */
+.errorState {
+  text-align: center;
+  background: #fee2e2;
+  border-radius: 1rem;
+  padding: 2rem;
+  color: #dc2626;
+}
+.retryBtn {
+  margin-top: 1rem;
+  background: #dc2626;
+  color: white;
+  border: none;
+  padding: 0.5rem 1.5rem;
+  border-radius: 2rem;
+  cursor: pointer;
+}
+.retryBtn:hover {
+  background: #b91c1c;
+}
+
+/* Loading Skeletons */
+.loadingSkeleton {
+  height: 200px;
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.2s infinite;
+  border-radius: 1rem;
+}
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.staggerItem {
+  animation: fadeInUp 0.4s cubic-bezier(0.2, 0.9, 0.4, 1.1) both;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .container {
+    padding: 1rem;
+  }
+  .title {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+  }
+  .sectionTitle {
+    font-size: 1.2rem;
+  }
+  .orderCard {
+    padding: 1rem;
+  }
+}

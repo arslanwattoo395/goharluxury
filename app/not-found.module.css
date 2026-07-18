@@ -1,0 +1,292 @@
+/* not-found.module.css – Cosmic pizza adventure */
+
+.wrapper {
+  min-height: 100vh;
+  background: radial-gradient(ellipse at center, #0a0f2a 0%, #030618 100%);
+  overflow-x: hidden;
+  position: relative;
+  font-family: system-ui, 'Segoe UI', 'Poppins', sans-serif;
+}
+
+.space {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.1s ease-out;
+}
+
+/* Stars */
+.stars {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.star {
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  background: white;
+  border-radius: 50%;
+  opacity: 0.6;
+  animation: twinkle 2s infinite alternate;
+}
+@keyframes twinkle {
+  0% { opacity: 0.2; transform: scale(1); }
+  100% { opacity: 1; transform: scale(1.2); }
+}
+
+/* Wormhole (3D spinning rings) */
+.wormhole {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 350px;
+  height: 350px;
+  pointer-events: none;
+  z-index: 0;
+}
+.ring {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 3px solid rgba(255, 100, 100, 0.4);
+  border-radius: 50%;
+  animation: spin 8s linear infinite;
+  box-shadow: 0 0 20px rgba(255, 80, 80, 0.3);
+}
+.ring:nth-child(2) {
+  width: 70%;
+  height: 70%;
+  top: 15%;
+  left: 15%;
+  border-color: rgba(255, 180, 60, 0.5);
+  animation-duration: 12s;
+  animation-direction: reverse;
+}
+.ring:nth-child(3) {
+  width: 40%;
+  height: 40%;
+  top: 30%;
+  left: 30%;
+  border-color: rgba(255, 220, 100, 0.6);
+  animation-duration: 6s;
+}
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* Floating pizza slices */
+.pizzaSlice1, .pizzaSlice2, .pizzaSlice3, .pizzaSlice4 {
+  position: absolute;
+  font-size: 3rem;
+  filter: drop-shadow(0 8px 12px rgba(0,0,0,0.3));
+  animation: float 6s infinite ease-in-out;
+  z-index: 2;
+}
+.pizzaSlice1 {
+  top: 15%;
+  left: 10%;
+  animation-duration: 5s;
+  transform: rotate(15deg);
+}
+.pizzaSlice2 {
+  top: 70%;
+  left: 85%;
+  animation-duration: 7s;
+  transform: rotate(-20deg);
+}
+.pizzaSlice3 {
+  top: 85%;
+  left: 20%;
+  animation-duration: 8s;
+  transform: rotate(30deg);
+}
+.pizzaSlice4 {
+  top: 20%;
+  right: 10%;
+  animation-duration: 6s;
+  transform: rotate(-10deg);
+}
+@keyframes float {
+  0% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-30px) rotate(5deg); }
+  100% { transform: translateY(0px) rotate(0deg); }
+}
+
+/* Scooter & delivery box */
+.scooter {
+  position: absolute;
+  bottom: 15%;
+  right: 15%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation: wobble 3s infinite alternate;
+  z-index: 3;
+}
+.scooterBody {
+  font-size: 5rem;
+  filter: drop-shadow(0 10px 15px rgba(0,0,0,0.4));
+}
+.deliveryBox {
+  font-size: 2.5rem;
+  animation: bounceBox 2s infinite alternate;
+  margin-top: -1rem;
+}
+@keyframes wobble {
+  from { transform: translateX(0px) rotate(0deg); }
+  to { transform: translateX(15px) rotate(3deg); }
+}
+@keyframes bounceBox {
+  from { transform: translateY(0px); }
+  to { transform: translateY(-15px); }
+}
+.floatingCrumbs {
+  position: absolute;
+  top: -20px;
+  right: -20px;
+  font-size: 1.2rem;
+  animation: spinCrumbs 4s infinite linear;
+}
+@keyframes spinCrumbs {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* Crumb particles */
+.crumbs {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.crumb {
+  position: absolute;
+  font-size: 0.9rem;
+  opacity: 0.7;
+  animation: crumbFloat 10s infinite linear;
+}
+@keyframes crumbFloat {
+  0% { transform: translateY(0vh) rotate(0deg); opacity: 0; }
+  20% { opacity: 0.8; }
+  80% { opacity: 0.8; }
+  100% { transform: translateY(100vh) rotate(360deg); opacity: 0; }
+}
+
+/* Message box */
+.message {
+  position: relative;
+  z-index: 10;
+  text-align: center;
+  background: rgba(10, 15, 42, 0.7);
+  backdrop-filter: blur(12px);
+  border-radius: 2rem;
+  padding: 2rem;
+  max-width: 90%;
+  width: 650px;
+  margin: 2rem;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 20px 35px -10px rgba(0,0,0,0.5);
+}
+.glitch {
+  font-size: 7rem;
+  font-weight: 800;
+  color: #ff6b6b;
+  text-shadow: 0.05em 0 0 rgba(255,0,0,0.75), -0.05em -0.025em 0 rgba(0,255,0,0.75);
+  animation: glitch 0.3s infinite;
+  margin: 0;
+}
+@keyframes glitch {
+  0% { text-shadow: 0.05em 0 0 rgba(255,0,0,0.75), -0.05em -0.025em 0 rgba(0,255,0,0.75); }
+  50% { text-shadow: -0.05em 0 0 rgba(255,0,0,0.75), 0.05em 0.025em 0 rgba(0,255,0,0.75); }
+  100% { text-shadow: 0.05em 0 0 rgba(255,0,0,0.75), -0.05em -0.025em 0 rgba(0,255,0,0.75); }
+}
+.subtitle {
+  font-size: 1.5rem;
+  color: white;
+  margin: 1rem 0 0.5rem;
+}
+.description {
+  color: #cbd5e1;
+  margin-bottom: 2rem;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+.btn {
+  background: #ff6b6b;
+  color: white;
+  text-decoration: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 3rem;
+  font-weight: 600;
+  transition: transform 0.2s, background 0.2s;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.btn:hover {
+  background: #ee5a24;
+  transform: scale(1.05);
+  box-shadow: 0 6px 14px rgba(255,107,107,0.4);
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .glitch {
+    font-size: 4rem;
+  }
+  .subtitle {
+    font-size: 1.2rem;
+  }
+  .description {
+    font-size: 0.85rem;
+  }
+  .btn {
+    padding: 0.4rem 1rem;
+    font-size: 0.8rem;
+  }
+  .scooterBody {
+    font-size: 3rem;
+  }
+  .deliveryBox {
+    font-size: 1.5rem;
+  }
+  .pizzaSlice1, .pizzaSlice2, .pizzaSlice3, .pizzaSlice4 {
+    font-size: 2rem;
+  }
+  .wormhole {
+    width: 200px;
+    height: 200px;
+  }
+}
+
+/* Reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  .star, .pizzaSlice1, .pizzaSlice2, .pizzaSlice3, .pizzaSlice4,
+  .scooter, .deliveryBox, .floatingCrumbs, .crumb, .ring {
+    animation: none !important;
+  }
+  .glitch {
+    animation: none;
+    text-shadow: none;
+  }
+}

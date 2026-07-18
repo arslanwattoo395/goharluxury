@@ -1,0 +1,231 @@
+/* BranchAvailabilityManager.module.css – modern admin style, no Tailwind */
+
+.container {
+  margin-top: 1.5rem;
+  border-top: 1px solid #e5e7eb;
+  padding-top: 1.5rem;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0;
+}
+
+.bulkActions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.bulkEnableBtn,
+.bulkDisableBtn {
+  background: none;
+  border: 1px solid #d1d5db;
+  padding: 0.3rem 0.8rem;
+  border-radius: 2rem;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.bulkEnableBtn:hover {
+  background: #dcfce7;
+  border-color: #22c55e;
+}
+.bulkDisableBtn:hover {
+  background: #fee2e2;
+  border-color: #ef4444;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-bottom: 1rem;
+}
+
+.searchInput {
+  flex: 2;
+  min-width: 200px;
+  padding: 0.5rem 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 2rem;
+  font-size: 0.9rem;
+}
+.searchInput:focus {
+  outline: none;
+  border-color: #dc2626;
+  box-shadow: 0 0 0 2px rgba(220, 38, 38, 0.2);
+}
+
+.filterSelect {
+  padding: 0.5rem 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 2rem;
+  background: white;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.tableWrapper {
+  overflow-x: auto;
+  border-radius: 1rem;
+  border: 1px solid #e5e7eb;
+  background: white;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+.table th {
+  text-align: left;
+  padding: 0.8rem;
+  background: #f9fafb;
+  font-weight: 600;
+  color: #4b5563;
+  border-bottom: 1px solid #e5e7eb;
+}
+.table td {
+  padding: 0.8rem;
+  border-bottom: 1px solid #f3f4f6;
+  vertical-align: middle;
+}
+.row:hover {
+  background: #fef2f2;
+}
+.emptyRow {
+  text-align: center;
+  color: #6b7280;
+  padding: 2rem;
+}
+
+/* Toggle switch */
+.toggleSwitch {
+  position: relative;
+  display: inline-block;
+  width: 44px;
+  height: 24px;
+  margin-right: 0.5rem;
+  vertical-align: middle;
+}
+.toggleSwitch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #cbd5e1;
+  transition: 0.2s;
+  border-radius: 24px;
+}
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 18px;
+  width: 18px;
+  left: 3px;
+  bottom: 3px;
+  background-color: white;
+  transition: 0.2s;
+  border-radius: 50%;
+}
+input:checked + .slider {
+  background-color: #dc2626;
+}
+input:checked + .slider:before {
+  transform: translateX(20px);
+}
+.statusText {
+  font-size: 0.85rem;
+  color: #4b5563;
+}
+
+.saveError {
+  background: #fee2e2;
+  color: #dc2626;
+  padding: 0.6rem;
+  border-radius: 0.75rem;
+  margin-top: 1rem;
+  text-align: center;
+}
+
+.footer {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.saveBtn {
+  background: #dc2626;
+  color: white;
+  border: none;
+  padding: 0.5rem 1.2rem;
+  border-radius: 2rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+.saveBtn:hover:not(:disabled) {
+  background: #b91c1c;
+  transform: scale(1.02);
+}
+.saveBtn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.loading,
+.errorState {
+  text-align: center;
+  padding: 2rem;
+  background: #f9fafb;
+  border-radius: 1rem;
+  color: #6b7280;
+}
+.errorState {
+  background: #fee2e2;
+  color: #dc2626;
+}
+.retryBtn {
+  margin-top: 0.5rem;
+  background: #dc2626;
+  color: white;
+  border: none;
+  padding: 0.3rem 1rem;
+  border-radius: 2rem;
+  cursor: pointer;
+}
+.retryBtn:hover {
+  background: #b91c1c;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .toolbar {
+    flex-direction: column;
+  }
+  .searchInput, .filterSelect {
+    width: 100%;
+  }
+}

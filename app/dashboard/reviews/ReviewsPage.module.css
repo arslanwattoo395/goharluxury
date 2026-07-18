@@ -1,0 +1,255 @@
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+  animation: fadeIn 0.3s ease;
+}
+.title {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 2rem;
+}
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+.statCard {
+  background: white;
+  border-radius: 1rem;
+  padding: 1rem;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+.statValue {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #1f2937;
+}
+.statLabel {
+  font-size: 0.8rem;
+  color: #6b7280;
+}
+.stars {
+  font-size: 0.9rem;
+  letter-spacing: 2px;
+  color: #fbbf24;
+}
+.filtersBar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-bottom: 2rem;
+  align-items: center;
+}
+.searchWrapper {
+  flex: 2;
+  min-width: 200px;
+}
+.searchInput {
+  width: 100%;
+  padding: 0.5rem 1rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 2rem;
+  font-size: 0.9rem;
+}
+.searchInput:focus {
+  outline: none;
+  border-color: #dc2626;
+  box-shadow: 0 0 0 2px rgba(220,38,38,0.2);
+}
+.filterSelect {
+  padding: 0.5rem 1rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 2rem;
+  background: white;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+.refreshBtn {
+  background: #f3f4f6;
+  border: none;
+  padding: 0.5rem 1.2rem;
+  border-radius: 2rem;
+  cursor: pointer;
+}
+.refreshBtn:hover {
+  background: #e5e7eb;
+}
+.reviewsList {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.reviewCard {
+  background: white;
+  border-radius: 1rem;
+  padding: 1.2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.reviewCard:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+.hiddenCard {
+  opacity: 0.6;
+  background: #f9fafb;
+}
+.reviewHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.stars {
+  font-size: 1.1rem;
+  color: #fbbf24;
+  letter-spacing: 2px;
+}
+.badges {
+  display: flex;
+  gap: 0.5rem;
+}
+.featuredBadge {
+  background: #fef3c7;
+  color: #b45309;
+  padding: 0.2rem 0.5rem;
+  border-radius: 2rem;
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+.hiddenBadge {
+  background: #e5e7eb;
+  color: #4b5563;
+  padding: 0.2rem 0.5rem;
+  border-radius: 2rem;
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+.reviewText {
+  margin: 0.5rem 0;
+  font-size: 0.9rem;
+  color: #374151;
+  line-height: 1.4;
+}
+.reviewFooter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 0.5rem;
+  font-size: 0.8rem;
+  color: #6b7280;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.actions {
+  display: flex;
+  gap: 0.8rem;
+}
+.actionBtn {
+  background: none;
+  border: none;
+  font-size: 0.8rem;
+  cursor: pointer;
+  padding: 0.2rem 0.5rem;
+  border-radius: 1rem;
+  transition: background 0.2s;
+}
+.actionBtn:hover {
+  background: #f3f4f6;
+}
+.deleteBtn:hover {
+  background: #fee2e2;
+  color: #dc2626;
+}
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+.pageBtn {
+  background: white;
+  border: 1px solid #e5e7eb;
+  padding: 0.4rem 1rem;
+  border-radius: 2rem;
+  cursor: pointer;
+}
+.pageBtn:hover:not(:disabled) {
+  background: #f3f4f6;
+  border-color: #dc2626;
+}
+.pageBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.pageInfo {
+  color: #4b5563;
+}
+.skeletonList {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.skeletonRow {
+  height: 100px;
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  border-radius: 1rem;
+  animation: shimmer 1.2s infinite;
+}
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+.errorState, .emptyState {
+  text-align: center;
+  padding: 3rem;
+  background: white;
+  border-radius: 1rem;
+  color: #6b7280;
+}
+.errorState {
+  color: #dc2626;
+}
+.retryBtn {
+  margin-top: 1rem;
+  background: #dc2626;
+  color: white;
+  border: none;
+  padding: 0.5rem 1.5rem;
+  border-radius: 2rem;
+  cursor: pointer;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@media (max-width: 768px) {
+  .container {
+    padding: 1rem;
+  }
+  .title {
+    font-size: 1.5rem;
+  }
+  .statsGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .filtersBar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .reviewHeader {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .actions {
+    flex-wrap: wrap;
+  }
+}

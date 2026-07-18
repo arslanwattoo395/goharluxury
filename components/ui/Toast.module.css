@@ -1,0 +1,158 @@
+/* Toast.module.css – Premium, spring animations, responsive */
+
+.toastContainer {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  pointer-events: none;
+}
+@media (max-width: 640px) {
+  .toastContainer {
+    top: auto;
+    bottom: 20px;
+    right: 20px;
+    left: 20px;
+    align-items: stretch;
+  }
+}
+
+.toast {
+  pointer-events: auto;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12), 0 2px 4px rgba(0, 0, 0, 0.04);
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px 16px;
+  min-width: 280px;
+  max-width: 380px;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  transform: translateX(0);
+  transition: opacity 0.2s, transform 0.3s cubic-bezier(0.34, 1.2, 0.64, 1);
+}
+@media (max-width: 640px) {
+  .toast {
+    max-width: none;
+    width: 100%;
+  }
+}
+.slideIn {
+  animation: slideInRight 0.3s cubic-bezier(0.34, 1.2, 0.64, 1) forwards;
+}
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(100%);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+@media (max-width: 640px) {
+  @keyframes slideInRight {
+    from {
+      opacity: 0;
+      transform: translateY(100%);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+/* Colors */
+.green {
+  border-left: 4px solid #22c55e;
+}
+.red {
+  border-left: 4px solid #ef4444;
+}
+.amber {
+  border-left: 4px solid #f59e0b;
+}
+.blue {
+  border-left: 4px solid #3b82f6;
+}
+.orange {
+  border-left: 4px solid #f97316;
+}
+.purple {
+  border-left: 4px solid #a855f7;
+}
+.teal {
+  border-left: 4px solid #14b8a6;
+}
+
+.icon {
+  flex-shrink: 0;
+}
+.green .icon { color: #22c55e; }
+.red .icon { color: #ef4444; }
+.amber .icon { color: #f59e0b; }
+.blue .icon { color: #3b82f6; }
+.orange .icon { color: #f97316; }
+.purple .icon { color: #a855f7; }
+.teal .icon { color: #14b8a6; }
+
+.content {
+  flex: 1;
+}
+.title {
+  display: block;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #1f2937;
+}
+.message {
+  font-size: 0.8rem;
+  color: #4b5563;
+  margin-top: 2px;
+}
+
+.closeBtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  color: #9ca3af;
+  border-radius: 8px;
+  transition: background 0.2s;
+}
+.closeBtn:hover {
+  background: #f3f4f6;
+  color: #4b5563;
+}
+
+.progressBar {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 3px;
+  background: currentColor;
+  opacity: 0.6;
+  transition: width 0.05s linear;
+}
+.green .progressBar { background: #22c55e; }
+.red .progressBar { background: #ef4444; }
+.amber .progressBar { background: #f59e0b; }
+.blue .progressBar { background: #3b82f6; }
+.orange .progressBar { background: #f97316; }
+.purple .progressBar { background: #a855f7; }
+.teal .progressBar { background: #14b8a6; }
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .toast {
+    animation: none !important;
+  }
+}

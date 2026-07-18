@@ -1,0 +1,267 @@
+/* src/app/dashboard/analytics/AnalyticsPage.module.css */
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+  animation: fadeIn 0.3s ease;
+}
+.title {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 2rem;
+  color: #1f2937;
+}
+.cardsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+.card {
+  background: white;
+  border-radius: 1rem;
+  padding: 1.2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+.cardTitle {
+  font-size: 0.8rem;
+  color: #6b7280;
+  margin-bottom: 0.5rem;
+}
+.cardValue {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #1f2937;
+}
+.section {
+  margin-bottom: 2rem;
+  background: white;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+.section h2 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+.chartWrapper {
+  margin: 1rem 0;
+}
+.chartLabels {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 0.5rem;
+  font-size: 0.7rem;
+  color: #6b7280;
+}
+.barChart, .barChartRevenue {
+  display: flex;
+  align-items: flex-end;
+  gap: 4px;
+  height: 200px;
+  margin-bottom: 0.5rem;
+}
+.barContainer {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  height: 100%;
+}
+.bar {
+  width: 100%;
+  background: #dc2626;
+  border-radius: 4px 4px 0 0;
+  transition: height 0.3s;
+  position: relative;
+  min-height: 4px;
+}
+.barRevenue {
+  width: 100%;
+  background: #3b82f6;
+  border-radius: 4px 4px 0 0;
+  transition: height 0.3s;
+  min-height: 4px;
+}
+.barValue {
+  display: block;
+  position: absolute;
+  top: -20px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: 0.7rem;
+  color: #374151;
+  white-space: nowrap;
+}
+.twoColumns {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+@media (min-width: 768px) {
+  .twoColumns {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+.column {
+  background: white;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+.column h2 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+.branchRow {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-bottom: 0.8rem;
+}
+.branchRow span:first-child {
+  width: 120px;
+  font-size: 0.9rem;
+}
+.branchBarWrapper {
+  flex: 1;
+  position: relative;
+  background: #e5e7eb;
+  border-radius: 1rem;
+  height: 28px;
+  overflow: hidden;
+}
+.branchBar {
+  background: #10b981;
+  height: 100%;
+  border-radius: 1rem;
+  transition: width 0.3s;
+}
+.branchCount {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 0.8rem;
+  color: #374151;
+  font-weight: 500;
+}
+.topList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  margin-bottom: 1.5rem;
+}
+.topItem {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 0.5rem;
+  border-bottom: 1px solid #f3f4f6;
+}
+.rank {
+  font-weight: 600;
+  color: #9ca3af;
+  width: 30px;
+}
+.itemName {
+  flex: 1;
+  font-weight: 500;
+}
+.itemCount {
+  font-size: 0.8rem;
+  color: #6b7280;
+}
+.infoCards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+.infoCard {
+  background: linear-gradient(135deg, #fef2f2 0%, #ffffff 100%);
+  border-radius: 1rem;
+  padding: 1.2rem;
+  border-left: 4px solid #dc2626;
+}
+.infoLabel {
+  font-size: 0.8rem;
+  color: #6b7280;
+  margin-bottom: 0.25rem;
+}
+.infoValue {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #1f2937;
+}
+.infoSub {
+  font-size: 0.7rem;
+  color: #9ca3af;
+  margin-top: 0.25rem;
+}
+.skeletonCard, .skeletonChart, .skeletonList {
+  background: #f3f4f6;
+  border-radius: 1rem;
+  animation: pulse 1.2s infinite;
+  margin-bottom: 1rem;
+}
+.skeletonCard {
+  height: 100px;
+}
+.skeletonChart {
+  height: 300px;
+}
+.skeletonList {
+  height: 200px;
+}
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+.errorState {
+  text-align: center;
+  background: #fee2e2;
+  border-radius: 1rem;
+  padding: 2rem;
+  color: #dc2626;
+}
+.retryBtn {
+  margin-top: 1rem;
+  background: #dc2626;
+  color: white;
+  border: none;
+  padding: 0.5rem 1.5rem;
+  border-radius: 2rem;
+  cursor: pointer;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@media (max-width: 640px) {
+  .container {
+    padding: 1rem;
+  }
+  .title {
+    font-size: 1.5rem;
+  }
+  .cardValue {
+    font-size: 1.4rem;
+  }
+  .barValue {
+    font-size: 0.6rem;
+    top: -16px;
+  }
+  .branchRow span:first-child {
+    width: 90px;
+    font-size: 0.8rem;
+  }
+}

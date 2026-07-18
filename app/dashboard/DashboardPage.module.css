@@ -1,0 +1,226 @@
+/* src/app/dashboard/DashboardPage.module.css */
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 1.5rem;
+  animation: fadeIn 0.3s ease;
+}
+
+/* Cards grid */
+.cardsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+.card {
+  background: white;
+  border-radius: 1rem;
+  padding: 1.2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+.cardTitle {
+  font-size: 0.8rem;
+  color: #6b7280;
+  margin-bottom: 0.5rem;
+}
+.cardValue {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #1f2937;
+}
+@media (min-width: 768px) {
+  .cardValue {
+    font-size: 2rem;
+  }
+}
+
+/* Sections */
+.section {
+  margin-bottom: 2rem;
+}
+.sectionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+.sectionTitle {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #1f2937;
+}
+.viewAllLink {
+  font-size: 0.85rem;
+  color: #dc2626;
+  text-decoration: none;
+}
+.viewAllLink:hover {
+  text-decoration: underline;
+}
+
+/* Table */
+.tableWrapper {
+  overflow-x: auto;
+  background: white;
+  border-radius: 1rem;
+  border: 1px solid #e5e7eb;
+}
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+}
+.table th {
+  text-align: left;
+  padding: 1rem;
+  background: #f9fafb;
+  font-weight: 600;
+  color: #4b5563;
+  border-bottom: 1px solid #e5e7eb;
+}
+.table td {
+  padding: 0.8rem 1rem;
+  border-bottom: 1px solid #f3f4f6;
+}
+.row:hover {
+  background: #fef2f2;
+}
+.emptyRow {
+  text-align: center;
+  padding: 2rem;
+  color: #6b7280;
+}
+
+/* Status badges */
+.statusBadge {
+  display: inline-block;
+  padding: 0.2rem 0.5rem;
+  border-radius: 2rem;
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+.pending {
+  background: #fef3c7;
+  color: #b45309;
+}
+.confirmed {
+  background: #dbeafe;
+  color: #1e40af;
+}
+.preparing {
+  background: #e0e7ff;
+  color: #3730a3;
+}
+.out_for_delivery {
+  background: #fed7aa;
+  color: #9a3412;
+}
+.delivered {
+  background: #dcfce7;
+  color: #166534;
+}
+.cancelled {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+/* Quick Actions */
+.quickActions {
+  margin-top: 2rem;
+}
+.actionsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+.actionCard {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 1rem;
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  text-decoration: none;
+  color: #1f2937;
+  transition: transform 0.2s, border-color 0.2s;
+}
+.actionCard:hover {
+  transform: translateY(-2px);
+  border-color: #dc2626;
+}
+.actionIcon {
+  font-size: 1.5rem;
+}
+.actionCard span {
+  font-weight: 500;
+}
+
+/* Loading skeletons */
+.skeletonCard {
+  background: #f3f4f6;
+  border-radius: 1rem;
+  height: 100px;
+  animation: pulse 1.2s infinite;
+}
+.skeletonTable {
+  background: #f3f4f6;
+  border-radius: 1rem;
+  height: 300px;
+  animation: pulse 1.2s infinite;
+  margin-top: 1rem;
+}
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+/* Error state */
+.errorState {
+  text-align: center;
+  background: #fee2e2;
+  border-radius: 1rem;
+  padding: 2rem;
+  color: #dc2626;
+}
+.retryBtn {
+  margin-top: 1rem;
+  background: #dc2626;
+  color: white;
+  border: none;
+  padding: 0.5rem 1.5rem;
+  border-radius: 2rem;
+  cursor: pointer;
+}
+.retryBtn:hover {
+  background: #b91c1c;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .container {
+    padding: 1rem;
+  }
+  .cardsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .cardValue {
+    font-size: 1.4rem;
+  }
+  .table th, .table td {
+    padding: 0.6rem;
+  }
+}
